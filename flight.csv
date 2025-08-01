@@ -1,0 +1,7 @@
+﻿Id,DepartureCountry,DestinationCountry,DepartureDate,DepartureAirport,ArrivalAirport,BasePrice
+1,Palestine,Jordan,2025-08-10,Gaza Airport,Amman Airport,100
+2,Egypt,Turkey,2025-09-05,Cairo International,Istanbul Airport,150
+3,USA,UK,2025-10-15,JFK Airport,Heathrow Airport,300
+4,Germany,France,2025-11-01,Berlin Airport,Charles de Gaulle,200
+
+
